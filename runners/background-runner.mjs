@@ -17,6 +17,7 @@ const args = parseArgs(process.argv);
 const runId = args["run-id"];
 const cwd = args["cwd"];
 const task = args["task"];
+const workItemId = args["work-item-id"];
 const metaPath = args["meta-path"];
 const logPath = args["log-path"];
 const piCommand = args["pi-command"] || "pi";
@@ -28,6 +29,7 @@ function writeMeta(patch) {
     ...current,
     ...patch,
     id: runId,
+    workItemId,
     cwd,
     task,
     model,
