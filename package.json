@@ -16,6 +16,9 @@
   "engines": {
     "node": ">=20"
   },
+  "exports": {
+    ".": "./extensions/jj-agents/index.ts"
+  },
   "files": [
     "extensions",
     "runners",
