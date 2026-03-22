@@ -1,0 +1,41 @@
+{
+  "name": "pi-jj-agents",
+  "version": "0.1.0",
+  "description": "A pi package for managed pi agent runs tied to jj workspaces",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "jj",
+    "jujutsu",
+    "agents",
+    "workflow"
+  ],
+  "author": "Manu S Ajith <neo@codingarena.in>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "extensions",
+    "runners",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node ./scripts/check.mjs",
+    "pack:dry-run": "npm pack --dry-run",
+    "prepublishOnly": "npm run check && npm run pack:dry-run"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*",
+    "@sinclair/typebox": "*"
+  }
+}
