@@ -27,8 +27,10 @@ function run(command, args) {
   "README.md",
   "LICENSE",
   "extensions/jj-agents/index.ts",
+  "extensions/jj-agents/lib/context.ts",
   "extensions/jj-agents/lib/paths.ts",
   "extensions/jj-agents/lib/runs.ts",
+  "extensions/jj-agents/lib/shared.ts",
   "runners/background-runner.mjs",
   "scripts/check.mjs",
 ].forEach(ensure);
